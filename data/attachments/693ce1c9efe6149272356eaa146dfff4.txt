@@ -1,0 +1,4 @@
+2026-11-30 21:19:06,058 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
+2026-11-30 21:19:06,443 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
+2026-11-30 21:19:06,444 | UserApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/users params=None
+2026-11-30 21:19:08,418 | UserApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/users -> 200
