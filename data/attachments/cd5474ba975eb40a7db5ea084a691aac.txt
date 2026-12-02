@@ -1,0 +1,4 @@
+2026-12-02 05:42:09,783 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
+2026-12-02 05:42:10,419 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
+2026-12-02 05:42:10,420 | SuiteApi | DEBUG | POST https://app.testomat.io/api/a-farewell-to-arms/suites params=None
+2026-12-02 05:42:10,663 | SuiteApi | DEBUG | POST https://app.testomat.io/api/a-farewell-to-arms/suites -> 403

@@ -1,0 +1,4 @@
+2026-12-02 05:42:09,617 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
+2026-12-02 05:42:10,479 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
+2026-12-02 05:42:10,481 | JiraIssueApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/jira/issues params=None
+2026-12-02 05:42:10,866 | JiraIssueApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/jira/issues -> 400
