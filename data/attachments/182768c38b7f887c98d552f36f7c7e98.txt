@@ -1,6 +1,0 @@
-2026-12-02 05:42:26,067 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
-2026-12-02 05:42:27,336 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
-2026-12-02 05:42:27,337 | TemplateApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/templates/kind/test params=None
-2026-12-02 05:42:27,628 | TemplateApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/templates/kind/test -> 200
-2026-12-02 05:42:27,628 | TemplateApi | DEBUG | POST https://app.testomat.io/api/a-farewell-to-arms/templates/refresh params=None
-2026-12-02 05:42:27,935 | TemplateApi | DEBUG | POST https://app.testomat.io/api/a-farewell-to-arms/templates/refresh -> 403

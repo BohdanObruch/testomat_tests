@@ -1,4 +1,0 @@
-2026-12-02 05:42:11,137 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
-2026-12-02 05:42:11,727 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
-2026-12-02 05:42:11,729 | AnalyticsApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/analytics/runenvs params={'envs': None, 'tags': None}
-2026-12-02 05:42:12,640 | AnalyticsApi | DEBUG | GET https://app.testomat.io/api/a-farewell-to-arms/analytics/runenvs -> 400

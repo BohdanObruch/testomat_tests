@@ -1,2 +1,0 @@
-2026-12-02 05:42:16,028 | UserProjectApi | DEBUG | GET https://app.testomat.io/api/user_projects/jiraissues params=None
-2026-12-02 05:42:16,333 | UserProjectApi | DEBUG | GET https://app.testomat.io/api/user_projects/jiraissues -> 200
