@@ -1,0 +1,2 @@
+2026-12-30 15:59:46,993 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects params=None
+2026-12-30 15:59:47,222 | ProjectApi | DEBUG | GET https://app.testomat.io/api/projects -> 200
